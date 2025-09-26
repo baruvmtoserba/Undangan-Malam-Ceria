@@ -1,0 +1,30 @@
+    .body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      text-align: center;
+    }
+    .container {
+      position: relative;
+      width: 100%;
+      max-width: 600px;
+      margin: auto;
+      display: absolute;
+    }
+    .undangan {
+      width: 100%;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    }
+    .overlay {
+      position: relative;
+      bottom: 20px;
+      /* left: 0; */
+      width: 100%;
+      color: white;
+      text-shadow: 1px 1px 3px black;
+      display: flex;
+      text-align: center;
+    }
+    .qr {
+      margin-top: 15px;
+    }
